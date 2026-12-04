@@ -1,5 +1,7 @@
 # 🐕 강아지 집 찾기
 
+[![Cozylab](https://github.com/cozylab-games.png?size=40)](https://github.com/cozylab-games) **by [Cozylab](https://github.com/cozylab-games)** · 코지랩, 작고 포근한 도트 게임 실험실
+
 > 길을 잃은 강아지가 주인에게 돌아가는 8비트 러닝 게임
 
 **🎮 [지금 바로 플레이하기](https://[your-username].github.io/[your-repo-name]/)**
