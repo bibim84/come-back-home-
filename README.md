@@ -4,7 +4,7 @@
 
 > 길을 잃은 강아지가 주인에게 돌아가는 8비트 러닝 게임
 
-**🎮 [지금 바로 플레이하기](https://[your-username].github.io/[your-repo-name]/)**
+**🎮 [지금 바로 플레이하기](https://bibim84.github.io/come-back-home-/)**
 
 ---
 
